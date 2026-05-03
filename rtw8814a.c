@@ -397,7 +397,7 @@ static int rtw8814a_mac_init(struct rtw_dev *rtwdev)
 
 	rtw_write32_mask(rtwdev, REG_RRSR, 0xfffff, 0xfffff);
 
-	rtw_write16(rtwdev, REG_RETRY_LIMIT, 0x3030);
+	rtw_write16(rtwdev, REG_RETRY_LIMIT, 0x3f3f);
 
 	rtw_write16(rtwdev, REG_RXFLTMAP0, 0xffff);
 	rtw_write16(rtwdev, REG_RXFLTMAP1, 0x0400);

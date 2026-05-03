@@ -881,7 +881,7 @@ void rtw_fw_set_keep_alive_cmd(struct rtw_dev *rtwdev, bool enable)
 	struct rtw_fw_wow_keep_alive_para mode = {
 		.adopt = true,
 		.pkt_type = KEEP_ALIVE_NULL_PKT,
-		.period = 5,
+		.period = 2,
 	};
 
 	SET_H2C_CMD_ID_CLASS(h2c_pkt, H2C_CMD_KEEP_ALIVE);
@@ -900,7 +900,7 @@ void rtw_fw_set_disconnect_decision_cmd(struct rtw_dev *rtwdev, bool enable)
 	struct rtw_fw_wow_disconnect_para mode = {
 		.adopt = true,
 		.period = 30,
-		.retry_count = 5,
+		.retry_count = 10,
 	};
 
 	SET_H2C_CMD_ID_CLASS(h2c_pkt, H2C_CMD_DISCONNECT_DECISION);

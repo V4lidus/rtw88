@@ -1674,8 +1674,7 @@ static void rtw_init_ht_cap(struct rtw_dev *rtwdev,
 
 	ht_cap->ht_supported = true;
 	ht_cap->cap = 0;
-	ht_cap->cap |= IEEE80211_HT_CAP_SGI_20 |
-			IEEE80211_HT_CAP_MAX_AMSDU |
+	ht_cap->cap |= IEEE80211_HT_CAP_MAX_AMSDU |
 			(1 << IEEE80211_HT_CAP_RX_STBC_SHIFT);
 
 	if (rtw_chip_has_rx_ldpc(rtwdev))
@@ -1685,8 +1684,7 @@ static void rtw_init_ht_cap(struct rtw_dev *rtwdev,
 
 	if (efuse->hw_cap.bw & BIT(RTW_CHANNEL_WIDTH_40))
 		ht_cap->cap |= IEEE80211_HT_CAP_SUP_WIDTH_20_40 |
-				IEEE80211_HT_CAP_DSSSCCK40 |
-				IEEE80211_HT_CAP_SGI_40;
+				IEEE80211_HT_CAP_DSSSCCK40;
 	ht_cap->ampdu_factor = IEEE80211_HT_MAX_AMPDU_64K;
 	ht_cap->ampdu_density = chip->ampdu_density;
 	ht_cap->mcs.tx_params = IEEE80211_HT_MCS_TX_DEFINED;
@@ -1711,7 +1709,6 @@ static void rtw_init_vht_cap(struct rtw_dev *rtwdev,
 
 	vht_cap->vht_supported = true;
 	vht_cap->cap = IEEE80211_VHT_CAP_MAX_MPDU_LENGTH_11454 |
-		       IEEE80211_VHT_CAP_SHORT_GI_80 |
 		       IEEE80211_VHT_CAP_RXSTBC_1 |
 		       IEEE80211_VHT_CAP_HTC_VHT |
 		       IEEE80211_VHT_CAP_MAX_A_MPDU_LENGTH_EXPONENT_MASK |

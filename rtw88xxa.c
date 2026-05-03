@@ -527,7 +527,7 @@ static void rtw88xxa_init_wmac_setting(struct rtw_dev *rtwdev)
 static void rtw88xxa_init_adaptive_ctrl(struct rtw_dev *rtwdev)
 {
 	rtw_write32_mask(rtwdev, REG_RRSR, 0xfffff, 0xffff1);
-	rtw_write16(rtwdev, REG_RETRY_LIMIT, 0x3030);
+	rtw_write16(rtwdev, REG_RETRY_LIMIT, 0x3f3f);
 }
 
 static void rtw88xxa_init_edca(struct rtw_dev *rtwdev)

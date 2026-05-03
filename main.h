@@ -109,7 +109,7 @@ static inline void fsleep(unsigned long usecs)
 #define RTW_MAX_SEC_CAM_NUM		32
 #define MAX_PG_CAM_BACKUP_NUM		8
 
-#define RTW_SCAN_MAX_SSIDS		4
+#define RTW_SCAN_MAX_SSIDS		8
 
 #define RTW_MAX_PATTERN_NUM		12
 #define RTW_MAX_PATTERN_MASK_SIZE	16

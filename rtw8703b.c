@@ -15,7 +15,7 @@
 #include "rtw8723x.h"
 
 #define BIT_MASK_TXQ_INIT (BIT(7))
-#define WLAN_RL_VAL 0x3030
+#define WLAN_RL_VAL 0x3f3f
 /* disable BAR */
 #define WLAN_BAR_VAL 0x0201ffff
 #define WLAN_PIFS_VAL 0
@@ -1923,7 +1923,7 @@ const struct rtw_chip_info rtw8703b_hw_spec = {
 	.rx_ldpc = false,
 	.tx_stbc = false,
 	.max_power_index = 0x3f,
-	.ampdu_density = IEEE80211_HT_MPDU_DENSITY_16,
+	.ampdu_density = IEEE80211_HT_MPDU_DENSITY_2,
 	.usb_tx_agg_desc_num = 1, /* Not sure if this chip has USB interface */
 	.hw_feature_report = true,
 	.c2h_ra_report_size = 7,

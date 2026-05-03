@@ -17,7 +17,7 @@
 #include "debug.h"
 
 #define WLAN_SLOT_TIME		0x09
-#define WLAN_RL_VAL		0x3030
+#define WLAN_RL_VAL		0x3f3f
 #define WLAN_BAR_VAL		0x0201ffff
 #define BIT_MASK_TBTT_HOLD	0x00000fff
 #define BIT_SHIFT_TBTT_HOLD	8
@@ -2168,7 +2168,7 @@ const struct rtw_chip_info rtw8723d_hw_spec = {
 	.rfe_defs_size = ARRAY_SIZE(rtw8723d_rfe_defs),
 	.rx_ldpc = false,
 	.iqk_threshold = 8,
-	.ampdu_density = IEEE80211_HT_MPDU_DENSITY_16,
+	.ampdu_density = IEEE80211_HT_MPDU_DENSITY_2,
 	.max_scan_ie_len = IEEE80211_MAX_DATA_LEN,
 
 	.coex_para_ver = 0x2007022f,

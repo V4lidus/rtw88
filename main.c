@@ -2433,6 +2433,11 @@ int rtw_register_hw(struct rtw_dev *rtwdev, struct ieee80211_hw *hw)
 	hw->wiphy->sar_capa = &rtw_sar_capa;
 #endif
 
+#if LINUX_VERSION_CODE >= KERNEL_VERSION(5, 7, 0)
+	/* Allow jumbo frames up to the max 802.11n A-MSDU payload size */
+	hw->max_mtu = IEEE80211_MAX_MPDU_LEN_HT_7935;
+#endif
+
 	ret = rtw_regd_init(rtwdev);
 	if (ret) {
 		rtw_err(rtwdev, "failed to init regd\n");
